@@ -1,0 +1,13 @@
+#!/bin/zsh
+set -eu
+project=${0:A:h:h}
+app=${COURSE_1C_APP:-/Applications/1cv8t.localized/8.3.27.1688/1cv8t.app}
+base_path=${COURSE_1C_BASE:-$project/base}
+mode=$1
+shift
+case "$mode" in
+  designer) exec open -W -na "$app" --args DESIGNER "/F$base_path" /L en /DisableStartupDialogs /DisableStartupMessages "$@" ;;
+  enterprise) exec open -W -na "$app" --args ENTERPRISE "/F$base_path" /L ru /DisableStartupDialogs /DisableStartupMessages "$@" ;;
+  create) exec open -W -na "$app" --args CREATEINFOBASE "File=$base_path" /L en /DisableStartupDialogs /DisableStartupMessages "$@" ;;
+  *) print -u2 'Usage: scripts/1c designer|enterprise|create [arguments]'; exit 2 ;;
+esac

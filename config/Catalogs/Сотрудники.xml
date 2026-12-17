@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="30a1408c-0118-5eb3-8a99-4d3d5dccbf7c">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.Сотрудники" category="Object">
+        <xr:TypeId>a59fdf1a-89f1-5842-ae5a-e2c4b700a408</xr:TypeId>
+        <xr:ValueId>bc9605f5-b24a-5f2b-b5f3-b6b4153b289a</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.Сотрудники" category="Ref">
+        <xr:TypeId>43329ad4-273a-58d5-82d9-891bc28959d1</xr:TypeId>
+        <xr:ValueId>7be019ef-530b-58d4-a7e0-57088784b641</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.Сотрудники" category="Selection">
+        <xr:TypeId>6076aa1d-0262-5643-9c68-84638f6076b4</xr:TypeId>
+        <xr:ValueId>fbae1580-a696-550a-8d2d-11737172cf2f</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.Сотрудники" category="List">
+        <xr:TypeId>d9a37eea-dc31-546b-8741-f42f4915185d</xr:TypeId>
+        <xr:ValueId>a971459e-2bec-5137-a910-94f658865be9</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.Сотрудники" category="Manager">
+        <xr:TypeId>103ab5d8-4b2e-5f90-8a11-40ddce802b81</xr:TypeId>
+        <xr:ValueId>f5632896-1397-5dfb-aff9-0323889126db</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>Сотрудники</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Сотрудники</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <CodeLength>12</CodeLength>
+      <DescriptionLength>150</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <EditType>InDialog</EditType>
+      <Owners/>
+      <InputByString>
+        <xr:Field>Catalog.Сотрудники.StandardAttribute.Code</xr:Field>
+        <xr:Field>Catalog.Сотрудники.StandardAttribute.Description</xr:Field>
+      </InputByString>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="c9a6d063-297d-522c-bf45-8f2771955cf5">
+        <Properties>
+          <Name>ПользовательИБ</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Имя пользователя ИБ</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>80</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>

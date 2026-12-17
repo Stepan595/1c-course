@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet" xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+    <Autofill>false</Autofill>
+    <ChildItems>
+      <Button name="ОткрытьЗадачу" id="40"><Type>CommandBarButton</Type><CommandName>Form.Command.ОткрытьЗадачу</CommandName></Button>
+      <Button name="ОбновитьСписок" id="41"><Type>CommandBarButton</Type><CommandName>Form.Command.ОбновитьСписок</CommandName></Button>
+    </ChildItems>
+  </AutoCommandBar>
+  <Events><Event name="OnCreateAtServer">ПриСозданииНаСервере</Event></Events>
+  <ChildItems>
+    <Table name="Список" id="10">
+      <Representation>List</Representation>
+      <DataPath>СтрокиЗадач</DataPath>
+      <ReadOnly>true</ReadOnly>
+      <CommandBarLocation>None</CommandBarLocation>
+      <Events><Event name="Selection">ВыборЗадачи</Event></Events>
+      <ChildItems>
+        <LabelField name="Номер" id="20">
+          <DataPath>СтрокиЗадач.Номер</DataPath>
+          <Title><v8:item><v8:lang>ru</v8:lang><v8:content>Номер</v8:content></v8:item></Title>
+          <Width>12</Width>
+        </LabelField>
+        <LabelField name="Наименование" id="21">
+          <DataPath>СтрокиЗадач.Наименование</DataPath>
+          <Title><v8:item><v8:lang>ru</v8:lang><v8:content>Задача</v8:content></v8:item></Title>
+          <Width>28</Width>
+        </LabelField>
+        <LabelField name="БизнесПроцесс" id="22">
+          <DataPath>СтрокиЗадач.БизнесПроцесс</DataPath>
+          <Title><v8:item><v8:lang>ru</v8:lang><v8:content>Маршрут</v8:content></v8:item></Title>
+          <Width>28</Width>
+        </LabelField>
+        <LabelField name="Выдача" id="23">
+          <DataPath>СтрокиЗадач.Выдача</DataPath>
+          <Title><v8:item><v8:lang>ru</v8:lang><v8:content>Документ выдачи</v8:content></v8:item></Title>
+          <Width>36</Width>
+        </LabelField>
+        <LabelField name="Роль" id="24">
+          <DataPath>СтрокиЗадач.Роль</DataPath>
+          <Title><v8:item><v8:lang>ru</v8:lang><v8:content>Роль исполнителя</v8:content></v8:item></Title>
+          <Width>20</Width>
+        </LabelField>
+      </ChildItems>
+    </Table>
+  </ChildItems>
+  <Attributes>
+    <Attribute name="СтрокиЗадач" id="1">
+      <Type><v8:Type>v8:ValueTable</v8:Type></Type>
+      <Columns>
+        <Column name="Ссылка" id="1"><Type><v8:Type>cfg:TaskRef.ЗадачаАбонемента</v8:Type></Type></Column>
+        <Column name="Номер" id="2"><Type><v8:Type>xs:string</v8:Type></Type></Column>
+        <Column name="Наименование" id="3"><Type><v8:Type>xs:string</v8:Type></Type></Column>
+        <Column name="БизнесПроцесс" id="4"><Type><v8:Type>cfg:BusinessProcessRef.Абонемент</v8:Type></Type></Column>
+        <Column name="Выдача" id="5"><Type><v8:Type>cfg:DocumentRef.ВыдачаКниги</v8:Type></Type></Column>
+        <Column name="Роль" id="6"><Type><v8:Type>cfg:CatalogRef.РолиЗадач</v8:Type></Type></Column>
+      </Columns>
+    </Attribute>
+  </Attributes>
+  <Commands>
+    <Command name="ОткрытьЗадачу" id="40"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Открыть задачу</v8:content></v8:item></Title><Action>ОткрытьЗадачу</Action></Command>
+    <Command name="ОбновитьСписок" id="41"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Обновить</v8:content></v8:item></Title><Action>ОбновитьСписок</Action></Command>
+  </Commands>
+</Form>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet" xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+  <ChildItems>
+    <InputField name="Номер" id="20">
+      <DataPath>Объект.Номер</DataPath>
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Номер задачи</v8:content>
+        </v8:item>
+      </Title>
+      <ReadOnly>true</ReadOnly>
+    </InputField>
+    <InputField name="Наименование" id="21">
+      <DataPath>Объект.Наименование</DataPath>
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Действие</v8:content>
+        </v8:item>
+      </Title>
+      <ReadOnly>true</ReadOnly>
+    </InputField>
+    <InputField name="БизнесПроцесс" id="22">
+      <DataPath>Объект.БизнесПроцесс</DataPath>
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Маршрут</v8:content>
+        </v8:item>
+      </Title>
+      <ReadOnly>true</ReadOnly>
+    </InputField>
+    <InputField name="Роль" id="23">
+      <DataPath>Объект.Роль</DataPath>
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Роль</v8:content>
+        </v8:item>
+      </Title>
+      <ReadOnly>true</ReadOnly>
+    </InputField>
+    <InputField name="Сотрудник" id="24">
+      <DataPath>Объект.Сотрудник</DataPath>
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Сотрудник</v8:content>
+        </v8:item>
+      </Title>
+      <ReadOnly>true</ReadOnly>
+    </InputField>
+    <InputField name="Выполнена" id="25">
+      <DataPath>Объект.Выполнена</DataPath>
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Выполнена</v8:content>
+        </v8:item>
+      </Title>
+      <ReadOnly>true</ReadOnly>
+    </InputField>
+    <Button name="КнопкаДокумент" id="40">
+      <Type>UsualButton</Type>
+      <CommandName>Form.Command.ОткрытьВыдачу</CommandName>
+    </Button>
+    <Button name="КнопкаВыполнить" id="41">
+      <Type>UsualButton</Type>
+      <CommandName>Form.Command.ЗавершитьЗадачу</CommandName>
+    </Button>
+  </ChildItems>
+  <Attributes>
+    <Attribute name="Объект" id="1">
+      <Type>
+        <v8:Type>cfg:TaskObject.ЗадачаАбонемента</v8:Type>
+      </Type>
+      <MainAttribute>true</MainAttribute>
+    </Attribute>
+  </Attributes>
+  <Commands>
+    <Command name="ОткрытьВыдачу" id="40">
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Открыть документ задачи</v8:content>
+        </v8:item>
+      </Title>
+      <Action>ОткрытьВыдачу</Action>
+    </Command>
+    <Command name="ЗавершитьЗадачу" id="41">
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Выполнить задачу</v8:content>
+        </v8:item>
+      </Title>
+      <Action>ЗавершитьЗадачу</Action>
+    </Command>
+  </Commands>
+</Form>

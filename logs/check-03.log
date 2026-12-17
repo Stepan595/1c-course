@@ -1,0 +1,13 @@
+﻿МодульУправляемогоПриложения Invalid method possible: "Выполнить"
+{ОбщийМодуль.ДемонстрацияБиблиотеки.Модуль(1,9)}: Function name expected
+Функция <<?>>Выполнить(Режим) Экспорт (Verification: External connection)
+{ОбщийМодуль.ДемонстрацияБиблиотеки.Модуль(1,26)}: Unknown operator
+Функция Выполнить(Режим) <<?>>Экспорт (Verification: External connection)
+{ОбщийМодуль.ДемонстрацияБиблиотеки.Модуль(1,33)}: Logical end of module source text encountered
+Функция Выполнить(Режим) Экспорт<<?>> (Verification: External connection)
+{ОбщийМодуль.ДемонстрацияБиблиотеки.Модуль(1,9)}: Function name expected
+Функция <<?>>Выполнить(Режим) Экспорт (Verification: Server)
+{ОбщийМодуль.ДемонстрацияБиблиотеки.Модуль(1,26)}: Unknown operator
+Функция Выполнить(Режим) <<?>>Экспорт (Verification: Server)
+{ОбщийМодуль.ДемонстрацияБиблиотеки.Модуль(1,33)}: Logical end of module source text encountered
+Функция Выполнить(Режим) Экспорт<<?>> (Verification: Server)

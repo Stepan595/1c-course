@@ -1,0 +1,14 @@
+#!/bin/zsh
+set -eu
+project=${0:A:h:h}
+iteration=$1
+shift
+for stage in load update check; do
+  case "$stage" in
+    load) args=( /LoadConfigFromFiles "$project/config" ) ;;
+    update) args=( /UpdateDBCfg ) ;;
+    check) args=( /CheckConfig -ThinClient -Server -ExternalConnection -ExtendedModulesCheck ) ;;
+  esac
+  "$project/scripts/1c" designer "${args[@]}" "$@" /Out "$project/logs/$stage-$iteration.log" /DumpResult "$project/logs/$stage-$iteration.result"
+  [[ $(tail -c 1 "$project/logs/$stage-$iteration.result") == 0 ]] || exit 1
+done

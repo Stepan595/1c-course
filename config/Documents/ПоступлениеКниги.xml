@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="3c49318b-88f3-5d37-8223-d8ea9b000691">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.ПоступлениеКниги" category="Object">
+        <xr:TypeId>01509b6e-829a-5a9f-b4f6-cb66c6d9b4d4</xr:TypeId>
+        <xr:ValueId>fcfaa829-fe75-5fb5-a212-e451e1d0632a</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.ПоступлениеКниги" category="Ref">
+        <xr:TypeId>7575a51c-d8fd-5cb9-8bdb-8438d8bc7d2f</xr:TypeId>
+        <xr:ValueId>60abc7e5-c9f6-5638-98ad-51e0ff606e17</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.ПоступлениеКниги" category="Selection">
+        <xr:TypeId>ed689fad-bfb8-562b-95d6-d8b40fbe8e95</xr:TypeId>
+        <xr:ValueId>d74e7d14-59c9-5d9e-bf94-0c0df55cc917</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.ПоступлениеКниги" category="List">
+        <xr:TypeId>0d15b2be-bfdd-5667-aa4d-dc02aa0b926c</xr:TypeId>
+        <xr:ValueId>c95cec72-de47-547b-ae0b-d0a0f212aa91</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.ПоступлениеКниги" category="Manager">
+        <xr:TypeId>967876a0-e704-5d45-b04e-11802d96665b</xr:TypeId>
+        <xr:ValueId>09f3e43c-81cf-5af3-831a-7381a80b9972</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ПоступлениеКниги</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Поступление книги</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <NumberType>String</NumberType>
+      <NumberLength>10</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <Posting>Allow</Posting>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecords>
+        <xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ДвиженияФонда</xr:Item>
+      </RegisterRecords>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteSelected</RegisterRecordsWritingOnPost>
+      <DefaultObjectForm>Document.ПоступлениеКниги.Form.Карточка</DefaultObjectForm>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="997d4923-84a4-5b53-a554-50969cb56f34">
+        <Properties>
+          <Name>Экземпляр</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Экземпляр</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Экземпляры</v8:Type>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Form>Карточка</Form>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

@@ -1,0 +1,1163 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<GraphicalSchema xmlns="http://v8.1c.ru/8.3/xcf/scheme" xmlns:sch="http://v8.1c.ru/8.2/data/graphscheme" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <BackColor>style:FieldBackColor</BackColor>
+  <GridEnabled>true</GridEnabled>
+  <DrawGridMode>Lines</DrawGridMode>
+  <GridHorizontalStep>20</GridHorizontalStep>
+  <GridVerticalStep>20</GridVerticalStep>
+  <PrintParameters>
+    <TopMargin>10</TopMargin>
+    <LeftMargin>10</LeftMargin>
+    <BottomMargin>10</BottomMargin>
+    <RightMargin>10</RightMargin>
+    <BlackAndWhite>false</BlackAndWhite>
+    <FitPageMode>Auto</FitPageMode>
+  </PrintParameters>
+  <Items>
+    <Start id="1" uuid="969203d4-7693-5a12-bcf6-ec436c9bc20f">
+      <Properties>
+        <Name>Старт</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Начало</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>1</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>0</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="20" right="310" bottom="55"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+      </Properties>
+      <Events>
+        <Event name="BeforeStart">ПроверитьЗапуск</Event>
+      </Events>
+    </Start>
+    <Activity id="2" uuid="d5a1e976-7c9a-52bc-a1b0-273ab09cc045">
+      <Properties>
+        <Name>ПроверитьЗаявку</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Регистратор · проверка заявки</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>2</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>2</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="80" right="310" bottom="124"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TaskDescription>Проверить заявку читателя</TaskDescription>
+        <Explanation/>
+        <Group>false</Group>
+        <AddressingAttributes>
+          <AddressingAttribute ref="Task.ЗадачаАбонемента.AddressingAttribute.Роль">
+            <Value xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xsi:type="xr:DesignTimeRef">Catalog.РолиЗадач.Регистратор</Value>
+          </AddressingAttribute>
+        </AddressingAttributes>
+      </Properties>
+      <Events>
+      </Events>
+    </Activity>
+    <Condition id="3" uuid="2c181649-e603-524f-8684-0f633a57610b">
+      <Properties>
+        <Name>ЧитательДопущен</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Читатель обслуживается?</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>3</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>5</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="150" right="310" bottom="198"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TruePortIndex>4</TruePortIndex>
+        <FalsePortIndex>3</FalsePortIndex>
+      </Properties>
+      <Events>
+        <Event name="ConditionCheck">ПроверитьЧитателя</Event>
+      </Events>
+    </Condition>
+    <Activity id="4" uuid="e3a79e00-c86c-5425-9e0c-ddff9983b42f">
+      <Properties>
+        <Name>ПроверитьФонд</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Хранитель фонда · сверка экземпляра</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>4</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>2</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="225" right="310" bottom="269"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TaskDescription>Сверить экземпляр с фондом</TaskDescription>
+        <Explanation/>
+        <Group>false</Group>
+        <AddressingAttributes>
+          <AddressingAttribute ref="Task.ЗадачаАбонемента.AddressingAttribute.Роль">
+            <Value xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xsi:type="xr:DesignTimeRef">Catalog.РолиЗадач.ХранительФонда</Value>
+          </AddressingAttribute>
+        </AddressingAttributes>
+      </Properties>
+      <Events>
+      </Events>
+    </Activity>
+    <Condition id="5" uuid="3009657a-fe5a-527b-8597-9bc602c75596">
+      <Properties>
+        <Name>Доступность</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Экземпляр доступен?</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>5</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>5</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="300" right="310" bottom="348"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TruePortIndex>4</TruePortIndex>
+        <FalsePortIndex>3</FalsePortIndex>
+      </Properties>
+      <Events>
+        <Event name="ConditionCheck">ПроверитьДоступность</Event>
+      </Events>
+    </Condition>
+    <Activity id="6" uuid="45de2be1-755b-568c-b571-4c69294dd35e">
+      <Properties>
+        <Name>Выдать</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Библиотекарь · выдача экземпляра</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>6</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>2</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="380" right="310" bottom="424"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TaskDescription>Выдать экземпляр</TaskDescription>
+        <Explanation/>
+        <Group>false</Group>
+        <AddressingAttributes>
+          <AddressingAttribute ref="Task.ЗадачаАбонемента.AddressingAttribute.Роль">
+            <Value xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xsi:type="xr:DesignTimeRef">Catalog.РолиЗадач.Библиотекарь</Value>
+          </AddressingAttribute>
+        </AddressingAttributes>
+      </Properties>
+      <Events>
+        <Event name="BeforeExecute">ПередВыдачей</Event>
+      </Events>
+    </Activity>
+    <Activity id="7" uuid="cf4a2a1c-c90f-56ff-af85-5c942f0ce566">
+      <Properties>
+        <Name>Принять</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Библиотекарь · приём возврата</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>7</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>2</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="455" right="310" bottom="499"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TaskDescription>Принять возврат</TaskDescription>
+        <Explanation/>
+        <Group>false</Group>
+        <AddressingAttributes>
+          <AddressingAttribute ref="Task.ЗадачаАбонемента.AddressingAttribute.Роль">
+            <Value xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xsi:type="xr:DesignTimeRef">Catalog.РолиЗадач.Библиотекарь</Value>
+          </AddressingAttribute>
+        </AddressingAttributes>
+      </Properties>
+      <Events>
+        <Event name="BeforeExecute">ПередВозвратом</Event>
+      </Events>
+    </Activity>
+    <Condition id="8" uuid="17c66ace-c2d5-59af-9394-6dcd93ac3311">
+      <Properties>
+        <Name>ВозвратВовремя</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Книга возвращена в срок?</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>8</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>5</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="530" right="310" bottom="578"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TruePortIndex>4</TruePortIndex>
+        <FalsePortIndex>3</FalsePortIndex>
+      </Properties>
+      <Events>
+        <Event name="ConditionCheck">ПроверитьСрок</Event>
+      </Events>
+    </Condition>
+    <Completion id="9" uuid="d80a72df-f6ba-5f4f-8052-2db10c845950">
+      <Properties>
+        <Name>Завершено</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Возвращено в срок</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>9</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>4</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="30" top="680" right="310" bottom="724"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+      </Properties>
+      <Events>
+        <Event name="OnComplete">ЗавершитьВозвратом</Event>
+      </Events>
+    </Completion>
+    <Completion id="10" uuid="ef79a9b1-4d29-50cc-9d0b-5f10005dc179">
+      <Properties>
+        <Name>ОтказЧитателю</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Читатель не обслуживается</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>10</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>4</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="380" top="197" right="680" bottom="241"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+      </Properties>
+      <Events>
+        <Event name="OnComplete">ЗавершитьОтказомЧитателю</Event>
+      </Events>
+    </Completion>
+    <Condition id="11" uuid="eea8bbc0-95a5-5844-9166-e0c096592dc4">
+      <Properties>
+        <Name>КнигаВФонде</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Экземпляр в фонде?</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>11</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>5</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="380" top="365" right="680" bottom="413"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TruePortIndex>3</TruePortIndex>
+        <FalsePortIndex>4</FalsePortIndex>
+      </Properties>
+      <Events>
+        <Event name="ConditionCheck">ПроверитьНаличиеВФонде</Event>
+      </Events>
+    </Condition>
+    <Completion id="12" uuid="00045c51-20f4-529e-88c5-606768b1a081">
+      <Properties>
+        <Name>Недоступно</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Экземпляр временно недоступен</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>12</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>4</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="720" top="450" right="990" bottom="494"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+      </Properties>
+      <Events>
+        <Event name="OnComplete">ЗавершитьОтказом</Event>
+      </Events>
+    </Completion>
+    <Completion id="13" uuid="d0991831-9139-508b-bb42-7b2696010419">
+      <Properties>
+        <Name>ЭкземплярВнеФонда</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Экземпляр вне фонда</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>13</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>4</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="380" top="450" right="680" bottom="494"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+      </Properties>
+      <Events>
+        <Event name="OnComplete">ЗавершитьВнеФонда</Event>
+      </Events>
+    </Completion>
+    <Activity id="14" uuid="7366216d-9069-5891-aa44-862f92281cda">
+      <Properties>
+        <Name>РазобратьПросрочку</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Заведующий · разбор просрочки</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>14</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>2</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="380" top="610" right="680" bottom="654"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+        <TaskDescription>Рассмотреть возврат с просрочкой</TaskDescription>
+        <Explanation/>
+        <Group>false</Group>
+        <AddressingAttributes>
+          <AddressingAttribute ref="Task.ЗадачаАбонемента.AddressingAttribute.Роль">
+            <Value xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xsi:type="xr:DesignTimeRef">Catalog.РолиЗадач.Заведующий</Value>
+          </AddressingAttribute>
+        </AddressingAttributes>
+      </Properties>
+      <Events>
+        <Event name="BeforeExecute">ПередРазборомПросрочки</Event>
+      </Events>
+    </Activity>
+    <Completion id="15" uuid="85f81fd3-daa8-52d8-9bdd-6febd41064b7">
+      <Properties>
+        <Name>Просрочено</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Возвращено с просрочкой</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>15</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>4</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <Location left="380" top="680" right="680" bottom="724"/>
+        <Border width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Border>
+        <Picture/>
+        <PictureSize>AutoSize</PictureSize>
+      </Properties>
+      <Events>
+        <Event name="OnComplete">ЗавершитьСПросрочкой</Event>
+      </Events>
+    </Completion>
+    <ConnectionLine id="16">
+      <Properties>
+        <Name>Линия16</Name>
+        <Title/>
+        <ToolTip/>
+        <TabOrder>16</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="55"/>
+          <Point x="170" y="80"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>Старт</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ПроверитьЗаявку</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="17">
+      <Properties>
+        <Name>Линия17</Name>
+        <Title/>
+        <ToolTip/>
+        <TabOrder>17</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="124"/>
+          <Point x="170" y="150"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ПроверитьЗаявку</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ЧитательДопущен</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="18">
+      <Properties>
+        <Name>Линия18</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Да</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>18</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="198"/>
+          <Point x="170" y="225"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ЧитательДопущен</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ПроверитьФонд</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="19">
+      <Properties>
+        <Name>Линия19</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Нет</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>19</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="310" y="174"/>
+          <Point x="530" y="174"/>
+          <Point x="530" y="197"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ЧитательДопущен</Item>
+            <PortIndex>3</PortIndex>
+          </From>
+          <To>
+            <Item>ОтказЧитателю</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="20">
+      <Properties>
+        <Name>Линия20</Name>
+        <Title/>
+        <ToolTip/>
+        <TabOrder>20</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="269"/>
+          <Point x="170" y="300"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ПроверитьФонд</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>Доступность</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="21">
+      <Properties>
+        <Name>Линия21</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Да</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>21</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="348"/>
+          <Point x="170" y="380"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>Доступность</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>Выдать</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="22">
+      <Properties>
+        <Name>Линия22</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Нет</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>22</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="310" y="324"/>
+          <Point x="530" y="324"/>
+          <Point x="530" y="365"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>Доступность</Item>
+            <PortIndex>3</PortIndex>
+          </From>
+          <To>
+            <Item>КнигаВФонде</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="23">
+      <Properties>
+        <Name>Линия23</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Да</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>23</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="680" y="389"/>
+          <Point x="855" y="389"/>
+          <Point x="855" y="450"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>КнигаВФонде</Item>
+            <PortIndex>3</PortIndex>
+          </From>
+          <To>
+            <Item>Недоступно</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="24">
+      <Properties>
+        <Name>Линия24</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Нет</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>24</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="530" y="413"/>
+          <Point x="530" y="450"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>КнигаВФонде</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ЭкземплярВнеФонда</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="25">
+      <Properties>
+        <Name>Линия25</Name>
+        <Title/>
+        <ToolTip/>
+        <TabOrder>25</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="424"/>
+          <Point x="170" y="455"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>Выдать</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>Принять</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="26">
+      <Properties>
+        <Name>Линия26</Name>
+        <Title/>
+        <ToolTip/>
+        <TabOrder>26</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="499"/>
+          <Point x="170" y="530"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>Принять</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ВозвратВовремя</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="27">
+      <Properties>
+        <Name>Линия27</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Да</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>27</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="170" y="578"/>
+          <Point x="170" y="680"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ВозвратВовремя</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>Завершено</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="28">
+      <Properties>
+        <Name>Линия28</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Нет</v8:content>
+          </v8:item>
+        </Title>
+        <ToolTip/>
+        <TabOrder>28</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="310" y="554"/>
+          <Point x="530" y="554"/>
+          <Point x="530" y="610"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ВозвратВовремя</Item>
+            <PortIndex>3</PortIndex>
+          </From>
+          <To>
+            <Item>РазобратьПросрочку</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="29">
+      <Properties>
+        <Name>Линия29</Name>
+        <Title/>
+        <ToolTip/>
+        <TabOrder>29</TabOrder>
+        <BackColor>auto</BackColor>
+        <TextColor>style:FormTextColor</TextColor>
+        <LineColor>style:BorderColor</LineColor>
+        <GroupNumber>0</GroupNumber>
+        <ZOrder>1</ZOrder>
+        <Hyperlink>false</Hyperlink>
+        <Transparent>false</Transparent>
+        <Font kind="AutoFont"/>
+        <HorizontalAlign>Center</HorizontalAlign>
+        <VerticalAlign>Center</VerticalAlign>
+        <PictureLocation>Left</PictureLocation>
+        <PivotPoints>
+          <Point x="530" y="654"/>
+          <Point x="530" y="680"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>РазобратьПросрочку</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>Просрочено</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <Line width="1" gap="false">
+          <v8ui:style xsi:type="sch:ConnectorLineType">Solid</v8ui:style>
+        </Line>
+        <DecorativeLine>false</DecorativeLine>
+        <TextLocation>FirstSegment</TextLocation>
+        <BeginArrow>None</BeginArrow>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+  </Items>
+</GraphicalSchema>

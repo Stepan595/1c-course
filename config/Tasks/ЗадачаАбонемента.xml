@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Task uuid="905db682-d99b-586e-8b5d-fffbc26d7668">
+    <InternalInfo>
+      <xr:GeneratedType name="TaskObject.ЗадачаАбонемента" category="Object">
+        <xr:TypeId>5973f2d0-eb74-5741-83a0-84272aefb02b</xr:TypeId>
+        <xr:ValueId>f4afcbc4-8601-5f1e-8242-4e970f5e8ca9</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskRef.ЗадачаАбонемента" category="Ref">
+        <xr:TypeId>71736861-2ef6-503a-bc3c-ceeaa628bddc</xr:TypeId>
+        <xr:ValueId>31c04589-6377-540c-be4e-46fde9394639</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskSelection.ЗадачаАбонемента" category="Selection">
+        <xr:TypeId>9df6012f-98ac-56ca-befb-a5e9582317eb</xr:TypeId>
+        <xr:ValueId>540ce7d9-c6ab-578e-ad5c-42ba5393c8c7</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskList.ЗадачаАбонемента" category="List">
+        <xr:TypeId>3f871734-0f96-5847-a88d-d97304f594d3</xr:TypeId>
+        <xr:ValueId>eac554c2-f748-5f88-9912-4d918f1b03aa</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskManager.ЗадачаАбонемента" category="Manager">
+        <xr:TypeId>afb30b90-e330-5ff0-92ea-de9591ce8f93</xr:TypeId>
+        <xr:ValueId>71af5e77-7b36-51b3-8b56-94b3b3e745ea</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ЗадачаАбонемента</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Задачи абонемента</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <NumberType>String</NumberType>
+      <NumberLength>12</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <TaskNumberAutoPrefix>DontUse</TaskNumberAutoPrefix>
+      <DescriptionLength>150</DescriptionLength>
+      <Addressing>InformationRegister.АдресацияЗадач</Addressing>
+      <MainAddressingAttribute>Task.ЗадачаАбонемента.AddressingAttribute.Сотрудник</MainAddressingAttribute>
+      <CurrentPerformer>SessionParameter.ТекущийИсполнитель</CurrentPerformer>
+      <DefaultObjectForm>Task.ЗадачаАбонемента.Form.Карточка</DefaultObjectForm>
+      <DefaultListForm>Task.ЗадачаАбонемента.Form.Список</DefaultListForm>
+    </Properties>
+    <ChildObjects>
+      <AddressingAttribute uuid="c4cd0602-e36a-5654-865d-09f0412020a9">
+        <Properties>
+          <Name>Сотрудник</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Сотрудник</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+          </Type>
+          <AddressingDimension>InformationRegister.АдресацияЗадач.Dimension.Сотрудник</AddressingDimension>
+        </Properties>
+      </AddressingAttribute>
+      <AddressingAttribute uuid="311b433d-fe50-5b09-921a-1017a1a3dcd9">
+        <Properties>
+          <Name>Роль</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Роль</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.РолиЗадач</v8:Type>
+          </Type>
+          <AddressingDimension>InformationRegister.АдресацияЗадач.Dimension.Роль</AddressingDimension>
+        </Properties>
+      </AddressingAttribute>
+      <Form>Карточка</Form>
+      <Form>Список</Form>
+    </ChildObjects>
+  </Task>
+</MetaDataObject>

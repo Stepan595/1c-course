@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="ecdf1c26-b116-5205-9e1b-1d7aa179b018">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.СписаниеКниги" category="Object">
+        <xr:TypeId>c509d89e-eaa5-5636-8232-6d4e35d95ba7</xr:TypeId>
+        <xr:ValueId>4864df97-35e7-5675-be6c-934673df5b51</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.СписаниеКниги" category="Ref">
+        <xr:TypeId>cc3d3de1-97e8-5dfd-92ae-a783aa3b7e27</xr:TypeId>
+        <xr:ValueId>02d24b3d-5930-57a3-b1f1-d4a37cfa6419</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.СписаниеКниги" category="Selection">
+        <xr:TypeId>7b887ca1-4d4f-500a-bf79-61b1bedb29f2</xr:TypeId>
+        <xr:ValueId>a4ea0c31-be92-5657-9317-9292f0384341</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.СписаниеКниги" category="List">
+        <xr:TypeId>57ba0849-7121-5db8-8de7-f3012b54c235</xr:TypeId>
+        <xr:ValueId>3411d87c-c104-573a-be80-4ff4e14b4de4</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.СписаниеКниги" category="Manager">
+        <xr:TypeId>8bdc67a2-1d4e-5af6-ba82-b1f38af16c92</xr:TypeId>
+        <xr:ValueId>521576a7-e55d-591f-9f15-44a2dea5974c</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>СписаниеКниги</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Списание книги</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <NumberType>String</NumberType>
+      <NumberLength>10</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <Posting>Allow</Posting>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecords>
+        <xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ДвиженияФонда</xr:Item>
+      </RegisterRecords>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteSelected</RegisterRecordsWritingOnPost>
+      <DefaultObjectForm>Document.СписаниеКниги.Form.Карточка</DefaultObjectForm>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="c869553a-ef9f-5f2e-9780-d83da4a8cf64">
+        <Properties>
+          <Name>Экземпляр</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Экземпляр</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Экземпляры</v8:Type>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="35d1b856-bcbc-59a8-a42d-9c4e4e9f519b">
+        <Properties>
+          <Name>Причина</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Причина списания</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>180</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Form>Карточка</Form>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

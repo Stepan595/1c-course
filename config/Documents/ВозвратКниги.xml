@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="74f051f6-3079-5546-a75b-13a98102911f">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.ВозвратКниги" category="Object">
+        <xr:TypeId>eaf3f797-2b4c-5cc0-975b-7e4aee9d7687</xr:TypeId>
+        <xr:ValueId>6a72ca1a-67b2-5ff0-86f8-7360877382cd</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.ВозвратКниги" category="Ref">
+        <xr:TypeId>8281393a-cda2-5182-91f9-40f490718ff4</xr:TypeId>
+        <xr:ValueId>8e2a8792-d363-55ba-ae92-a37ea15bb376</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.ВозвратКниги" category="Selection">
+        <xr:TypeId>fbcbd4c7-8dee-584d-a608-4d662d3ebde9</xr:TypeId>
+        <xr:ValueId>fc4b42f8-1b1e-593d-a246-fd28332da8ab</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.ВозвратКниги" category="List">
+        <xr:TypeId>4f6de4f5-a445-5b5e-bf05-5918e44110de</xr:TypeId>
+        <xr:ValueId>a891fa11-3cfe-548c-b4ab-fe1a5a55c557</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.ВозвратКниги" category="Manager">
+        <xr:TypeId>9fc0d501-49ea-5aad-b0d7-7c9a9bef8a81</xr:TypeId>
+        <xr:ValueId>39f400c6-4526-5c28-86f1-9a64eeef406c</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ВозвратКниги</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Возврат книги</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <NumberType>String</NumberType>
+      <NumberLength>10</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <Posting>Allow</Posting>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecords>
+        <xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ДвиженияФонда</xr:Item>
+      </RegisterRecords>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteSelected</RegisterRecordsWritingOnPost>
+      <DefaultObjectForm>Document.ВозвратКниги.Form.Карточка</DefaultObjectForm>
+      <DefaultListForm>Document.ВозвратКниги.Form.Список</DefaultListForm>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="6ab937da-3502-5300-99ea-2dbcd3e9fbdf">
+        <Properties>
+          <Name>Выдача</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Документ выдачи</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:DocumentRef.ВыдачаКниги</v8:Type>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Form>Карточка</Form>
+      <Form>Список</Form>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

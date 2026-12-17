@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Report uuid="b8080e69-eb05-5b8e-b5c5-b5a30abced2c">
+    <InternalInfo>
+      <xr:GeneratedType name="ReportObject.ТематическийКаталог" category="Object">
+        <xr:TypeId>fc26dabf-2d5d-54cb-99b0-db956194d802</xr:TypeId>
+        <xr:ValueId>2abfe05f-b35d-5c55-bdfa-2201eb20c18e</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="ReportManager.ТематическийКаталог" category="Manager">
+        <xr:TypeId>0584a908-bfe1-52ee-a729-d340d7c1e3ac</xr:TypeId>
+        <xr:ValueId>a2904465-962b-5cda-8fb7-5e7cd662e318</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ТематическийКаталог</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Тематический каталог</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DefaultForm>Report.ТематическийКаталог.Form.Отчет</DefaultForm>
+    </Properties>
+    <ChildObjects>
+      <Form>Отчет</Form>
+    </ChildObjects>
+  </Report>
+</MetaDataObject>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <AccumulationRegister uuid="2cf1f0b9-06cc-5e6c-aa84-dcebdf8fccdb">
+    <InternalInfo>
+      <xr:GeneratedType name="AccumulationRegisterRecord.ДвиженияФонда" category="Record">
+        <xr:TypeId>f0f63457-2ef2-5ffd-a959-364918076d8e</xr:TypeId>
+        <xr:ValueId>416792d5-c94b-5d77-ae20-affae079daec</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterManager.ДвиженияФонда" category="Manager">
+        <xr:TypeId>0d4b9707-f8cc-5a39-9f7a-afb75cbc9ee0</xr:TypeId>
+        <xr:ValueId>872fd185-659e-5004-b845-81dc57052817</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterSelection.ДвиженияФонда" category="Selection">
+        <xr:TypeId>e1e9bf29-e669-5cee-b1e8-242a645a41a7</xr:TypeId>
+        <xr:ValueId>39d66c2c-c3da-5ffa-a4b9-7ed353478ba2</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterList.ДвиженияФонда" category="List">
+        <xr:TypeId>d4ba0296-a2d2-5731-a6b8-b7d88a41c265</xr:TypeId>
+        <xr:ValueId>70d8ecc9-1cea-5ec0-aac3-9aa153b1cc0c</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterRecordSet.ДвиженияФонда" category="RecordSet">
+        <xr:TypeId>4b4b1f7b-d3e7-5c69-829c-fa3ccc98544d</xr:TypeId>
+        <xr:ValueId>c6b37353-6214-57cc-b738-712cdde35da2</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterRecordKey.ДвиженияФонда" category="RecordKey">
+        <xr:TypeId>346dd461-c2ad-5c5a-a3eb-8715806592c8</xr:TypeId>
+        <xr:ValueId>29837077-ee33-550d-9afa-c95b0022d9ac</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ДвиженияФонда</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Движения фонда</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <RegisterType>Turnovers</RegisterType>
+    </Properties>
+    <ChildObjects>
+      <Resource uuid="f1964892-dc38-5b78-904b-20456ecf0ef6">
+        <Properties>
+          <Name>Количество</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Количество</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>6</v8:Digits>
+              <v8:FractionDigits>0</v8:FractionDigits>
+              <v8:AllowedSign>Nonnegative</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+        </Properties>
+      </Resource>
+      <Dimension uuid="abc27549-dbeb-52c9-be8f-351e08aa4b4a">
+        <Properties>
+          <Name>Экземпляр</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Экземпляр</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Экземпляры</v8:Type>
+          </Type>
+        </Properties>
+      </Dimension>
+      <Attribute uuid="e9fe0f64-275f-57eb-9e73-cf25d54fa036">
+        <Properties>
+          <Name>Операция</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Операция</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:EnumRef.ОперацииФонда</v8:Type>
+          </Type>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="0c26490e-9c1c-5a34-aa29-fe68eec866c6">
+        <Properties>
+          <Name>Выдача</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Выдача</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:DocumentRef.ВыдачаКниги</v8:Type>
+          </Type>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="b19522f2-e5c1-5d41-8347-780efb72200a">
+        <Properties>
+          <Name>Читатель</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Читатель</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Читатели</v8:Type>
+          </Type>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="628d81c4-b91e-5c68-86a0-8054e72ac286">
+        <Properties>
+          <Name>ВозвратитьДо</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Срок возврата</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:dateTime</v8:Type>
+            <v8:DateQualifiers>
+              <v8:DateFractions>Date</v8:DateFractions>
+            </v8:DateQualifiers>
+          </Type>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </AccumulationRegister>
+</MetaDataObject>

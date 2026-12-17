@@ -1,0 +1,25 @@
+﻿Process database structure...
+
+Collecting service information...
+
+New object: Справочник.Книги
+New object: Справочник.Экземпляры
+New object: Справочник.Читатели
+New object: Справочник.Сотрудники
+New object: Справочник.РолиЗадач
+New object: Документ.ПоступлениеКниги
+New object: Документ.ВыдачаКниги
+New object: Документ.ВозвратКниги
+New object: Документ.СписаниеКниги
+New object: Перечисление.ОперацииФонда
+New object: Перечисление.ИсходыАбонемента
+New object: РегистрСведений.АдресацияЗадач
+New object: РегистрНакопления.ДвиженияФонда
+New object: БизнесПроцесс.Абонемент
+New object: Задача.ЗадачаАбонемента
+Object modified: Infobase users
+Accepting changes...
+
+Building help index...
+
+Configuration successfully updated

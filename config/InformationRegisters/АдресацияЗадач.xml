@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <InformationRegister uuid="f9206020-318f-5922-bb63-529677ddc8a8">
+    <InternalInfo>
+      <xr:GeneratedType name="InformationRegisterRecord.АдресацияЗадач" category="Record">
+        <xr:TypeId>1d167297-ae12-5b31-9b94-c6b25f7a94c4</xr:TypeId>
+        <xr:ValueId>8f787c72-4dea-51a6-b1ca-97f18f5ca9e8</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterManager.АдресацияЗадач" category="Manager">
+        <xr:TypeId>fe8117f1-928f-5965-99d9-534c8c1cced8</xr:TypeId>
+        <xr:ValueId>5bb19303-2900-5df7-8d7f-18425bdfcb29</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterSelection.АдресацияЗадач" category="Selection">
+        <xr:TypeId>112f1733-b80d-5386-9dcc-4bc988b6e577</xr:TypeId>
+        <xr:ValueId>4f305aed-242b-5c77-a6e8-38e6709ec075</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterList.АдресацияЗадач" category="List">
+        <xr:TypeId>4dd19e53-0316-50ce-b9cc-4d5b38cf04fe</xr:TypeId>
+        <xr:ValueId>1309034b-2a17-5e42-b569-9a50bda9fe4d</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterRecordSet.АдресацияЗадач" category="RecordSet">
+        <xr:TypeId>4b1f5960-081d-5c4b-94f8-6d7a1863981b</xr:TypeId>
+        <xr:ValueId>587b9194-188f-59b0-a47b-1fab10a156cb</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterRecordKey.АдресацияЗадач" category="RecordKey">
+        <xr:TypeId>a7d02ff1-bed2-52fc-99c7-9afac74a0e10</xr:TypeId>
+        <xr:ValueId>e236726b-17a5-5699-a7e5-17a909e0ed28</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterRecordManager.АдресацияЗадач" category="RecordManager">
+        <xr:TypeId>3c3b0ba8-0727-5d92-b6ae-4e10e6a376a7</xr:TypeId>
+        <xr:ValueId>c77b2b1f-91fb-5559-b3bb-732cf7ea4726</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>АдресацияЗадач</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Адресация задач</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+      <WriteMode>Independent</WriteMode>
+    </Properties>
+    <ChildObjects>
+      <Dimension uuid="2c600e03-380d-5a68-8953-ee38dd9841a8">
+        <Properties>
+          <Name>Сотрудник</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Сотрудник</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+          </Type>
+        </Properties>
+      </Dimension>
+      <Dimension uuid="2c08170e-bc00-5103-87b3-2819a1d9c27a">
+        <Properties>
+          <Name>Роль</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Роль задачи</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:CatalogRef.РолиЗадач</v8:Type>
+          </Type>
+        </Properties>
+      </Dimension>
+    </ChildObjects>
+  </InformationRegister>
+</MetaDataObject>

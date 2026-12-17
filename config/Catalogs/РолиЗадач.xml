@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="b6f9357f-34d7-518c-a938-37b6ce85aa83">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.РолиЗадач" category="Object">
+        <xr:TypeId>e57b07f8-022c-5367-941e-0274b7a8dc04</xr:TypeId>
+        <xr:ValueId>7a11fdba-91d8-5bd1-9943-8ab5516bb0c8</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.РолиЗадач" category="Ref">
+        <xr:TypeId>7bce06ec-d5f1-5ff6-b812-fff6860a2d56</xr:TypeId>
+        <xr:ValueId>ea3dbbc7-10c7-5c5d-a162-5dd30261553f</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.РолиЗадач" category="Selection">
+        <xr:TypeId>854307bc-ef3c-5e6e-9c9f-23525aa029b4</xr:TypeId>
+        <xr:ValueId>8d071db1-acd5-5ab0-a627-3aadabebb45c</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.РолиЗадач" category="List">
+        <xr:TypeId>31d44adf-46fc-52da-a47c-b05afc46cde4</xr:TypeId>
+        <xr:ValueId>bbdad2f6-d9a9-55c0-a103-9ffe7b59e4be</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.РолиЗадач" category="Manager">
+        <xr:TypeId>ba9ebe1f-da9b-5771-b53e-e78ecba09f63</xr:TypeId>
+        <xr:ValueId>51d87251-8f74-5ecc-912d-ad4532251275</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>РолиЗадач</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Роли задач</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <CodeLength>12</CodeLength>
+      <DescriptionLength>150</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <EditType>InDialog</EditType>
+      <Owners/>
+      <InputByString>
+        <xr:Field>Catalog.РолиЗадач.StandardAttribute.Code</xr:Field>
+        <xr:Field>Catalog.РолиЗадач.StandardAttribute.Description</xr:Field>
+      </InputByString>
+    </Properties>
+    <ChildObjects/>
+  </Catalog>
+</MetaDataObject>

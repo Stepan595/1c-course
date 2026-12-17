@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <DocumentJournal uuid="92965ba1-f326-4829-bfde-d261dfedd1d8">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentJournalSelection.ЖурналОперацийБиблиотеки" category="Selection">
+        <xr:TypeId>e360dc7b-08f6-482e-a37d-01b6f891999b</xr:TypeId>
+        <xr:ValueId>d1e8551e-1910-4ead-a623-d5268fb1cb44</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentJournalList.ЖурналОперацийБиблиотеки" category="List">
+        <xr:TypeId>11ca72fb-9dc6-4fc8-ba69-45a01fec40df</xr:TypeId>
+        <xr:ValueId>74a055f4-bc22-4446-8698-16b7a51c13d0</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentJournalManager.ЖурналОперацийБиблиотеки" category="Manager">
+        <xr:TypeId>d19988b5-ca36-4934-b3b1-61e1e371a5bb</xr:TypeId>
+        <xr:ValueId>a5747c7f-0665-45c8-9a37-106eeb7e9cce</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ЖурналОперацийБиблиотеки</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Журнал операций библиотеки</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <DefaultForm>DocumentJournal.ЖурналОперацийБиблиотеки.Form.Журнал</DefaultForm>
+      <UseStandardCommands>true</UseStandardCommands>
+      <RegisteredDocuments>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеКниги</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.ВыдачаКниги</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратКниги</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.СписаниеКниги</xr:Item>
+      </RegisteredDocuments>
+    </Properties>
+    <ChildObjects><Form>Журнал</Form></ChildObjects>
+  </DocumentJournal>
+</MetaDataObject>

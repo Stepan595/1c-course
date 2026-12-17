@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+  <Item id="f229e9a9-9c4c-58af-ae31-a6ea4e379073">
+    <Name>Библиотекарь</Name>
+    <Code>БИБЛ</Code>
+    <Description>Библиотекарь</Description>
+    <IsFolder>false</IsFolder>
+  </Item>
+  <Item id="59301222-7ed5-4e9b-a960-f344cf5e3a1e"><Name>Регистратор</Name><Code>РЕГ</Code><Description>Регистратор</Description><IsFolder>false</IsFolder></Item>
+  <Item id="58c436bb-4d85-4a1c-ae81-95db0ee720f6"><Name>ХранительФонда</Name><Code>ФОНД</Code><Description>Хранитель фонда</Description><IsFolder>false</IsFolder></Item>
+  <Item id="64e5a7e1-feb7-4f7d-938b-7f3ad91e320e"><Name>Заведующий</Name><Code>ЗАВ</Code><Description>Заведующий библиотекой</Description><IsFolder>false</IsFolder></Item>
+</PredefinedData>

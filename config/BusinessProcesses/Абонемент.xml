@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <BusinessProcess uuid="88196b30-d831-558b-8c56-aeeb326aa4b6">
+    <InternalInfo>
+      <xr:GeneratedType name="BusinessProcessObject.Абонемент" category="Object">
+        <xr:TypeId>5b168af1-1fdb-5562-897e-0a61d54abcbc</xr:TypeId>
+        <xr:ValueId>1bef8e3c-5109-5f3a-9c3d-a283e341c2b1</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessRef.Абонемент" category="Ref">
+        <xr:TypeId>c5724daf-e3c0-56a1-b44f-fada46e5d6f2</xr:TypeId>
+        <xr:ValueId>c176dfa3-74f3-500a-93a8-cb3e6e905612</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessSelection.Абонемент" category="Selection">
+        <xr:TypeId>aa095eea-7811-5f26-9467-35951c13eb83</xr:TypeId>
+        <xr:ValueId>fa87701e-191e-5562-8857-facd89a71013</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessList.Абонемент" category="List">
+        <xr:TypeId>dd85e293-f5a8-518b-81bb-3b85054799a1</xr:TypeId>
+        <xr:ValueId>e150a5d5-9a1b-5d81-be6b-20b94f65b438</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessManager.Абонемент" category="Manager">
+        <xr:TypeId>46b2e943-bdd4-575c-8ad4-08a43c17347a</xr:TypeId>
+        <xr:ValueId>fedfee67-1188-5616-8724-919eda31a0c5</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessRoutePointRef.Абонемент" category="RoutePointRef">
+        <xr:TypeId>4b64ceda-66a1-5410-800c-a79feb1fffb3</xr:TypeId>
+        <xr:ValueId>a9d77581-6262-56de-b3e2-810560e30157</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>Абонемент</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Маршруты абонемента</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <NumberType>String</NumberType>
+      <NumberLength>10</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <Autonumbering>true</Autonumbering>
+      <CheckUnique>true</CheckUnique>
+      <Task>Task.ЗадачаАбонемента</Task>
+      <DefaultObjectForm>BusinessProcess.Абонемент.Form.Маршрут</DefaultObjectForm>
+      <DefaultListForm>BusinessProcess.Абонемент.Form.Список</DefaultListForm>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="ad975539-78d1-5f5f-b752-296bcd9c6ec1">
+        <Properties>
+          <Name>Выдача</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Документ выдачи</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:DocumentRef.ВыдачаКниги</v8:Type>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="7b5403ff-152f-5974-a75f-768dea0f68fb">
+        <Properties>
+          <Name>Исход</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Исход</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>cfg:EnumRef.ИсходыАбонемента</v8:Type>
+          </Type>
+        </Properties>
+      </Attribute>
+      <Form>Маршрут</Form>
+      <Form>Список</Form>
+    </ChildObjects>
+  </BusinessProcess>
+</MetaDataObject>

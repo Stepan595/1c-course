@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Enum uuid="0ea92747-409e-57a5-91c9-c6080a485687">
+    <InternalInfo>
+      <xr:GeneratedType name="EnumRef.ИсходыАбонемента" category="Ref">
+        <xr:TypeId>2530d09a-3d7a-5d1a-8ae0-91277ec6960d</xr:TypeId>
+        <xr:ValueId>036ffc1b-8daa-55b7-aa6c-72c68de2ec3b</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumManager.ИсходыАбонемента" category="Manager">
+        <xr:TypeId>7d0204da-254b-54a4-8961-f568ee05a030</xr:TypeId>
+        <xr:ValueId>df124dbd-7b03-553a-b88c-4a4febd804ab</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumList.ИсходыАбонемента" category="List">
+        <xr:TypeId>6db1afd6-4344-512a-9b53-0a55b167fc9d</xr:TypeId>
+        <xr:ValueId>75f19a02-1900-5c84-b5a8-09989f1eba94</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ИсходыАбонемента</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Исходы абонемента</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+    </Properties>
+    <ChildObjects>
+      <EnumValue uuid="9d9bc4b7-07c0-5fb0-b8b5-c1032c15b57b">
+        <Properties>
+          <Name>Отказ</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Отказ: экземпляр недоступен</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="d53c12d4-0a94-5adf-af41-14257e7c7179">
+        <Properties>
+          <Name>Возвращено</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Возвращено в срок</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="9e005953-fed0-5d5e-a30a-6b91cb751cc5">
+        <Properties>
+          <Name>ЧитательНеАктивен</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Отказ: читатель не обслуживается</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="e68ed457-d54f-59d7-8454-82309ee23865">
+        <Properties>
+          <Name>ВнеФонда</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Отказ: экземпляр вне фонда</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="9061c72e-9a0b-56ac-92dc-a6f4d3531edc">
+        <Properties>
+          <Name>ВозвращеноСПросрочкой</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Возвращено с просрочкой</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+        </Properties>
+      </EnumValue>
+    </ChildObjects>
+  </Enum>
+</MetaDataObject>

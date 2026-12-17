@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="afec9b98-a794-5239-afec-b2f6755dc123">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.Книги" category="Object">
+        <xr:TypeId>c8bc4e77-c9a6-50ff-b5c5-6ac864667bb4</xr:TypeId>
+        <xr:ValueId>c0afe7c0-1a0c-553f-97ce-efab5aca18ba</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.Книги" category="Ref">
+        <xr:TypeId>c3d6b0d3-a7cf-5d4f-a276-eb6face4ce17</xr:TypeId>
+        <xr:ValueId>feafcd16-43f0-510b-9ff7-aa10547c7beb</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.Книги" category="Selection">
+        <xr:TypeId>ef3f3add-3d34-5fcf-b4bb-babdc07c9160</xr:TypeId>
+        <xr:ValueId>c47fc21f-4c25-5251-8fa6-b592ffbb0582</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.Книги" category="List">
+        <xr:TypeId>97100e0b-6fc7-5778-89d7-d1ac1c203072</xr:TypeId>
+        <xr:ValueId>39980b53-1baa-56cf-9d5a-7f72f6e73164</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.Книги" category="Manager">
+        <xr:TypeId>030932d1-35f0-5734-8737-3c483d8934eb</xr:TypeId>
+        <xr:ValueId>6d83cb61-4664-5a72-8ec3-f3b5f3915a4b</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>Книги</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Книги</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment/>
+      <UseStandardCommands>true</UseStandardCommands>
+      <CodeLength>12</CodeLength>
+      <DescriptionLength>150</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <EditType>InDialog</EditType>
+      <Owners/>
+      <InputByString>
+        <xr:Field>Catalog.Книги.StandardAttribute.Code</xr:Field>
+        <xr:Field>Catalog.Книги.StandardAttribute.Description</xr:Field>
+      </InputByString>
+      <DefaultObjectForm>Catalog.Книги.Form.Карточка</DefaultObjectForm>
+      <DefaultListForm>Catalog.Книги.Form.Список</DefaultListForm>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="d89e7a1d-e514-5c5c-9566-299a3e01dc1f">
+        <Properties>
+          <Name>Автор</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Автор</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>100</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="d9b7f312-2d63-5301-9874-88d8ced4dc61">
+        <Properties>
+          <Name>Издательство</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Издательство</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>100</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="ffcec858-bd4b-5088-b0d0-f47c1488feb9">
+        <Properties>
+          <Name>ГодИздания</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Год издания</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>4</v8:Digits>
+              <v8:FractionDigits>0</v8:FractionDigits>
+              <v8:AllowedSign>Nonnegative</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="432b7c31-db16-5916-bc9a-c796074469ea">
+        <Properties>
+          <Name>Страниц</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Количество страниц</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>5</v8:Digits>
+              <v8:FractionDigits>0</v8:FractionDigits>
+              <v8:AllowedSign>Nonnegative</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="d1a74e9d-d109-544e-9867-013f8f3aa564">
+        <Properties>
+          <Name>Тема</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Тема</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>100</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>ShowError</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="e9046eb4-4cce-56cc-883e-3118583849f2">
+        <Properties>
+          <Name>Цена</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Цена</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment/>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>12</v8:Digits>
+              <v8:FractionDigits>2</v8:FractionDigits>
+              <v8:AllowedSign>Nonnegative</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+        </Properties>
+      </Attribute>
+      <Form>Карточка</Form>
+      <Form>Список</Form>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>
